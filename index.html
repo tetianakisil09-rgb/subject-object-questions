@@ -1,0 +1,1795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subject vs. Object Questions — B1 English Lesson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --sage-primary: #4d7c6f;
+      --sage-dark: #3b6156;
+      --sage-light: #e6f0ec;
+      --sage-border: #bfd6ce;
+      --amber-light: #fef3c7;
+      --amber-text: #92400e;
+      --amber-border: #fcd34d;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --success-bg: #ecfdf5;
+      --success-text: #065f46;
+      --success-border: #6ee7b7;
+      --error-bg: #fef2f2;
+      --error-text: #991b1b;
+      --error-border: #fca5a5;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 6px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--slate-700);
+      font-size: 18px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header & Top Stepper */
+    .topbar {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--slate-200);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .topbar-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .lesson-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .level-pill {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--sage-border);
+    }
+
+    .lesson-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--slate-900);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .score-badge {
+      background: var(--bg-subtle);
+      color: var(--slate-700);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--slate-200);
+    }
+
+    .score-badge span {
+      color: var(--sage-dark);
+      font-weight: 700;
+    }
+
+    /* Stepper Navigation */
+    .stepper-wrap {
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .stepper {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+    }
+
+    .step-btn {
+      flex: 1 1 auto;
+      min-width: 145px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--slate-600);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .step-btn:hover {
+      background: rgba(255, 255, 255, 0.7);
+      color: var(--slate-900);
+    }
+
+    .step-btn.active {
+      background: var(--bg-card);
+      color: var(--sage-dark);
+      border-color: var(--sage-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--slate-200);
+      color: var(--slate-700);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .step-btn.active .step-num {
+      background: var(--sage-primary);
+      color: #ffffff;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    .section-panel {
+      display: none;
+    }
+
+    .section-panel.active {
+      display: block;
+    }
+
+    .section-header {
+      margin-bottom: 24px;
+    }
+
+    .section-header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--slate-900);
+      margin-bottom: 6px;
+    }
+
+    .section-prompt {
+      font-size: 19px;
+      color: var(--slate-600);
+    }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    /* Section 1: Discussion Cards */
+    .discuss-card {
+      background: var(--bg-card);
+      border: 1px solid var(--slate-200);
+      border-left: 5px solid var(--sage-primary);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .discuss-num {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--sage-primary);
+    }
+
+    .discuss-q {
+      font-size: 21px;
+      font-weight: 600;
+      color: var(--slate-900);
+      line-height: 1.45;
+    }
+
+    /* Section 2: Grammar Showcase */
+    .anchor-box {
+      background: var(--bg-card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .anchor-label {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--slate-500);
+      margin-bottom: 14px;
+    }
+
+    .anchor-sentence {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--slate-900);
+      line-height: 1.7;
+    }
+
+    .hl-subject {
+      display: inline-block;
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      border: 1px solid var(--sage-border);
+      padding: 2px 10px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+    }
+
+    .hl-object {
+      display: inline-block;
+      background: var(--amber-light);
+      color: var(--amber-text);
+      border: 1px solid var(--amber-border);
+      padding: 2px 10px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+    }
+
+    .legend-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 16px;
+      font-size: 15px;
+      color: var(--slate-600);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dot-subject {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      background: var(--sage-primary);
+    }
+
+    .dot-object {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      background: #d97706;
+    }
+
+    .compare-card {
+      background: var(--bg-card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .compare-card.subject-type {
+      border-top: 5px solid var(--sage-primary);
+    }
+
+    .compare-card.object-type {
+      border-top: 5px solid #d97706;
+    }
+
+    .type-badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 12px;
+    }
+
+    .type-badge.subj {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+    }
+
+    .type-badge.obj {
+      background: var(--amber-light);
+      color: var(--amber-text);
+    }
+
+    .qa-pair {
+      background: var(--bg-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .qa-q {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--slate-900);
+      margin-bottom: 6px;
+    }
+
+    .qa-a {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--slate-700);
+    }
+
+    .formula-box {
+      background: #f8fafc;
+      border: 1px dashed var(--slate-300);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--slate-700);
+      margin-top: 12px;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 24px;
+      background: var(--bg-card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 17px;
+    }
+
+    th {
+      background: var(--bg-subtle);
+      color: var(--slate-900);
+      font-weight: 700;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--slate-200);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .rules-box {
+      margin-top: 24px;
+      background: var(--sage-light);
+      border: 1px solid var(--sage-border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+
+    .rules-box h3 {
+      font-size: 20px;
+      color: var(--sage-dark);
+      margin-bottom: 12px;
+    }
+
+    .rules-list {
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      color: var(--slate-900);
+    }
+
+    .cross {
+      color: #b91c1c;
+      text-decoration: line-through;
+    }
+
+    .check-mark {
+      color: #065f46;
+      font-weight: 600;
+    }
+
+    /* Section 3: Guided Practice Controls & Items */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      background: var(--bg-card);
+      padding: 14px 18px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--slate-200);
+    }
+
+    .set-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .set-btn {
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--slate-300);
+      background: var(--bg-card);
+      color: var(--slate-700);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .set-btn.active {
+      background: var(--sage-primary);
+      color: #ffffff;
+      border-color: var(--sage-primary);
+    }
+
+    .drill-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .drill-card {
+      background: var(--bg-card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .drill-top {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .drill-index {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      background: var(--sage-light);
+      padding: 3px 10px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .drill-statement {
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--slate-900);
+    }
+
+    .drill-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .drill-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .row-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--slate-600);
+    }
+
+    .role-tag {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .role-tag.subj {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+    }
+
+    .role-tag.obj {
+      background: var(--amber-light);
+      color: var(--amber-text);
+    }
+
+    .input-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .starter-chip {
+      background: var(--bg-subtle);
+      border: 1px solid var(--slate-300);
+      color: var(--slate-900);
+      font-weight: 700;
+      font-size: 17px;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      min-width: 84px;
+      text-align: center;
+    }
+
+    .text-input {
+      flex: 1 1 280px;
+      font-family: inherit;
+      font-size: 18px;
+      color: var(--slate-900);
+      background: #ffffff;
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    .text-input:focus {
+      border-color: var(--sage-primary);
+      box-shadow: 0 0 0 3px rgba(77, 124, 111, 0.15);
+    }
+
+    .text-input.is-correct {
+      border-color: var(--success-border);
+      background: var(--success-bg);
+    }
+
+    .text-input.is-wrong {
+      border-color: var(--error-border);
+      background: var(--error-bg);
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s, border-color 0.15s;
+    }
+
+    .btn-primary {
+      background: var(--sage-primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--sage-dark);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--slate-700);
+      border-color: var(--slate-300);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-subtle);
+    }
+
+    .btn-sm {
+      padding: 7px 12px;
+      font-size: 14px;
+    }
+
+    .feedback-msg {
+      font-size: 15px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      display: none;
+    }
+
+    .feedback-msg.show {
+      display: block;
+    }
+
+    .feedback-msg.ok {
+      background: var(--success-bg);
+      color: var(--success-text);
+      border: 1px solid var(--success-border);
+    }
+
+    .feedback-msg.err {
+      background: var(--error-bg);
+      color: var(--error-text);
+      border: 1px solid var(--error-border);
+    }
+
+    .feedback-msg.info {
+      background: var(--bg-subtle);
+      color: var(--slate-700);
+      border: 1px solid var(--slate-300);
+    }
+
+    /* Section 4: Multiple Choice & Error Correction */
+    .sub-tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .quiz-item {
+      background: var(--bg-card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quiz-context {
+      font-size: 15px;
+      color: var(--slate-500);
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    .mc-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .mc-btn {
+      text-align: left;
+      font-family: inherit;
+      font-size: 18px;
+      font-weight: 600;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--slate-200);
+      background: var(--bg-card);
+      color: var(--slate-900);
+      cursor: pointer;
+      transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .mc-btn:hover {
+      border-color: var(--sage-primary);
+      background: var(--bg-page);
+    }
+
+    .mc-btn.chosen-correct {
+      border-color: var(--success-border);
+      background: var(--success-bg);
+      color: var(--success-text);
+    }
+
+    .mc-btn.chosen-wrong {
+      border-color: var(--error-border);
+      background: var(--error-bg);
+      color: var(--error-text);
+    }
+
+    .wrong-sentence {
+      font-size: 19px;
+      font-weight: 600;
+      color: #991b1b;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    /* Section 5: Speaking Challenge */
+    .speak-card {
+      background: var(--bg-card);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .speak-prompt {
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--slate-900);
+    }
+
+    .hint-box {
+      display: none;
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      border: 1px solid var(--sage-border);
+      padding: 10px 14px;
+      border-radius: var(--radius-md);
+      font-size: 17px;
+      font-weight: 600;
+    }
+
+    .hint-box.show {
+      display: block;
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--slate-200);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .anchor-sentence {
+        font-size: 20px;
+      }
+      .section-header h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="lesson-brand">
+        <span class="level-pill">B1 INTERMEDIATE</span>
+        <span class="lesson-title">Subject vs. Object Questions</span>
+      </div>
+      <div class="header-actions">
+        <div class="score-badge">Score: <span id="score-display">0</span> / <span id="total-display">44</span></div>
+        <button type="button" class="btn btn-secondary btn-sm" id="reset-all-btn">Reset All</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Stepper Tabs -->
+  <nav class="stepper-wrap" aria-label="Lesson sections">
+    <div class="stepper">
+      <button type="button" class="step-btn active" data-step="1">
+        <span class="step-num">1</span>
+        <span>Let's Talk</span>
+      </button>
+      <button type="button" class="step-btn" data-step="2">
+        <span class="step-num">2</span>
+        <span>How It Works</span>
+      </button>
+      <button type="button" class="step-btn" data-step="3">
+        <span class="step-num">3</span>
+        <span>Build Two Questions</span>
+      </button>
+      <button type="button" class="step-btn" data-step="4">
+        <span class="step-num">4</span>
+        <span>Spot &amp; Fix</span>
+      </button>
+      <button type="button" class="step-btn" data-step="5">
+        <span class="step-num">5</span>
+        <span>Ask Your Partner</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- SECTION 1: WARM-UP DISCUSSION -->
+    <section id="section-1" class="section-panel active">
+      <div class="section-header">
+        <h1>1. Let's Talk</h1>
+        <p class="section-prompt">Discuss these questions together. Give full answers and ask follow-up questions!</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="discuss-card">
+          <span class="discuss-num">Question 1</span>
+          <p class="discuss-q">Who likes ice cream the most in your family?</p>
+        </div>
+        <div class="discuss-card">
+          <span class="discuss-num">Question 2</span>
+          <p class="discuss-q">What did you eat for breakfast today?</p>
+        </div>
+        <div class="discuss-card">
+          <span class="discuss-num">Question 3</span>
+          <p class="discuss-q">Who loves chocolate or sweet snacks at your workplace?</p>
+        </div>
+        <div class="discuss-card">
+          <span class="discuss-num">Question 4</span>
+          <p class="discuss-q">Who usually cooks dinner in your home?</p>
+        </div>
+        <div class="discuss-card">
+          <span class="discuss-num">Question 5</span>
+          <p class="discuss-q">What kind of food do you never order at a restaurant?</p>
+        </div>
+        <div class="discuss-card">
+          <span class="discuss-num">Question 6</span>
+          <p class="discuss-q">Who always remembers everyone's birthday in your friend group?</p>
+        </div>
+      </div>
+
+      <div class="bottom-nav">
+        <span></span>
+        <button type="button" class="btn btn-primary" onclick="goToStep(2)">Next: How It Works &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 2: LANGUAGE FOCUS -->
+    <section id="section-2" class="section-panel">
+      <div class="section-header">
+        <h1>2. Subject vs. Object Questions</h1>
+        <p class="section-prompt">Look at the two highlighted parts of this sentence and compare the questions below.</p>
+      </div>
+
+      <!-- Anchor Example -->
+      <div class="anchor-box">
+        <div class="anchor-label">Example Sentence</div>
+        <p class="anchor-sentence">
+          <span class="hl-subject">My partner</span> ordered <span class="hl-object">a chocolate dessert</span> at the cafe yesterday.
+        </p>
+        <div class="legend-row">
+          <span class="legend-item"><span class="dot-subject"></span> <strong>Subject</strong> = the person/thing doing the action</span>
+          <span class="legend-item"><span class="dot-object"></span> <strong>Object</strong> = the person/thing receiving the action</span>
+        </div>
+      </div>
+
+      <!-- Side-by-side Comparison -->
+      <div class="grid-2">
+        <div class="compare-card object-type">
+          <span class="type-badge obj">Object Question</span>
+          <div class="qa-pair">
+            <div class="qa-q">What did my partner order?</div>
+            <div class="qa-a">&rarr; <span class="hl-object">A chocolate dessert.</span></div>
+          </div>
+          <p>We are asking about the <strong>object</strong> (what received the action).</p>
+          <p style="margin-top: 8px;">Because we already know the subject (<em>my partner</em>), we <strong>must use an auxiliary verb</strong> (<em>do / does / did</em>) + the base verb (<em>order</em>).</p>
+          <div class="formula-box">
+            Question word + do / does / did + subject + base verb?
+          </div>
+        </div>
+
+        <div class="compare-card subject-type">
+          <span class="type-badge subj">Subject Question</span>
+          <div class="qa-pair">
+            <div class="qa-q">Who ordered a chocolate dessert?</div>
+            <div class="qa-a">&rarr; <span class="hl-subject">My partner.</span></div>
+          </div>
+          <p>We are asking about the <strong>subject</strong> (who did the action).</p>
+          <p style="margin-top: 8px;"><strong>Who</strong> replaces the subject. We do <strong>NOT</strong> use <em>do / does / did</em>. The word order stays the same as a normal positive statement!</p>
+          <div class="formula-box">
+            Who / What + main verb (normal statement order)?
+          </div>
+        </div>
+      </div>
+
+      <!-- Tense Comparison Table -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tense</th>
+              <th>Subject Question (No <em>do / does / did</em>)</th>
+              <th>Object / Detail Question (With auxiliary)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Present Simple</strong></td>
+              <td>Who <strong>works</strong> here?<br><span style="font-size:15px; color:#64748b;">(Answer: <em>Anna works here.</em>)</span></td>
+              <td>Where <strong>do</strong> you <strong>work</strong>?<br><span style="font-size:15px; color:#64748b;">(Answer: <em>I work in Kyiv.</em>)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Past Simple</strong></td>
+              <td>Who <strong>called</strong> you last night?<br><span style="font-size:15px; color:#64748b;">(Answer: <em>Mark called me.</em>)</span></td>
+              <td>Who <strong>did</strong> you <strong>call</strong> last night?<br><span style="font-size:15px; color:#64748b;">(Answer: <em>I called Mark.</em>)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Present Continuous</strong></td>
+              <td>Who <strong>is making</strong> coffee?<br><span style="font-size:15px; color:#64748b;">(Answer: <em>David is making coffee.</em>)</span></td>
+              <td>What <strong>are</strong> you <strong>making</strong>?<br><span style="font-size:15px; color:#64748b;">(Answer: <em>I am making coffee.</em>)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Future (will)</strong></td>
+              <td>Who <strong>will help</strong> us tomorrow?<br><span style="font-size:15px; color:#64748b;">(Answer: <em>Sarah will help us.</em>)</span></td>
+              <td>Who <strong>will</strong> we <strong>help</strong> tomorrow?<br><span style="font-size:15px; color:#64748b;">(Answer: <em>We will help Sarah.</em>)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Golden Rules -->
+      <div class="rules-box">
+        <h3>3 Golden Rules to Remember</h3>
+        <ol class="rules-list">
+          <li>In Subject Questions, <strong>Who</strong> or <strong>What</strong> acts as the subject. Keep the normal verb form: add <strong>-s</strong> in Present Simple (<em>Who <strong>likes</strong> ice cream?</em>) and use the Past form in Past Simple (<em>Who <strong>ordered</strong> dessert?</em>).</li>
+          <li>Never add <em>do / does / did</em> in positive Subject Questions: <span class="cross">Who did call you?</span> &rarr; <span class="check-mark">Who called you?</span></li>
+          <li>Always use an auxiliary verb (<em>do / does / did</em>) when asking about the <strong>object</strong>, <strong>time (When)</strong>, <strong>place (Where)</strong>, or <strong>reason (Why)</strong>: <em>What <strong>do</strong> we enjoy?</em> / <em>When <strong>did</strong> the train arrive?</em></li>
+        </ol>
+      </div>
+
+      <div class="bottom-nav">
+        <button type="button" class="btn btn-secondary" onclick="goToStep(1)">&larr; Previous</button>
+        <button type="button" class="btn btn-primary" onclick="goToStep(3)">Next: Build Two Questions &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 3: GUIDED PRACTICE (14 SENTENCES) -->
+    <section id="section-3" class="section-panel">
+      <div class="section-header">
+        <h1>3. Build Two Questions</h1>
+        <p class="section-prompt">Read each sentence carefully. Write ONE <strong>Subject Question</strong> and ONE <strong>Object / Detail Question</strong> using the starter words given.</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="set-tabs">
+          <button type="button" class="set-btn active" data-set="all">All 14 Sentences</button>
+          <button type="button" class="set-btn" data-set="1">Set 1 (1–5)</button>
+          <button type="button" class="set-btn" data-set="2">Set 2 (6–10)</button>
+          <button type="button" class="set-btn" data-set="3">Set 3 (11–14)</button>
+        </div>
+        <span style="font-size: 14px; color: var(--slate-500);">Tip: Press <strong>Enter</strong> inside a box to check your answer.</span>
+      </div>
+
+      <div id="drill-container" class="drill-list"></div>
+
+      <div class="bottom-nav">
+        <button type="button" class="btn btn-secondary" onclick="goToStep(2)">&larr; Previous</button>
+        <button type="button" class="btn btn-primary" onclick="goToStep(4)">Next: Spot &amp; Fix &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SPOT THE MISTAKE & MINI QUIZ -->
+    <section id="section-4" class="section-panel">
+      <div class="section-header">
+        <h1>4. Spot the Mistake &amp; Quick Quiz</h1>
+        <p class="section-prompt">Test your accuracy in Part A and fix grammar mistakes in Part B.</p>
+      </div>
+
+      <div class="sub-tabs">
+        <button type="button" class="set-btn active" id="tab-part-a" onclick="switchPart4('a')">Part A: Choose the Correct Question (8)</button>
+        <button type="button" class="set-btn" id="tab-part-b" onclick="switchPart4('b')">Part B: Fix the Mistake (8)</button>
+      </div>
+
+      <div id="part-a-container"></div>
+      <div id="part-b-container" style="display: none;"></div>
+
+      <div class="bottom-nav">
+        <button type="button" class="btn btn-secondary" onclick="goToStep(3)">&larr; Previous</button>
+        <button type="button" class="btn btn-primary" onclick="goToStep(5)">Next: Ask Your Partner &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SPEAKING CHALLENGE -->
+    <section id="section-5" class="section-panel">
+      <div class="section-header">
+        <h1>5. Ask Your Partner</h1>
+        <p class="section-prompt">Form natural questions from the prompts below and ask your partner. Click "Show Question Starter" if you need a hint.</p>
+      </div>
+
+      <div id="speaking-container" class="grid-2"></div>
+
+      <div class="bottom-nav">
+        <button type="button" class="btn btn-secondary" onclick="goToStep(4)">&larr; Previous</button>
+        <button type="button" class="btn btn-primary" onclick="goToStep(1)">Back to Start</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // ==========================================
+    // DATA DEFINITIONS
+    // ==========================================
+
+    const drillItems = [
+      {
+        id: 1,
+        set: 1,
+        sentenceHTML: '<span class="hl-subject">We</span> enjoy <span class="hl-object">cucumber salad</span>.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who enjoys cucumber salad'],
+        q1Model: 'Who enjoys cucumber salad?',
+        q2Starter: 'What',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: ['what do we enjoy', 'what do you enjoy'],
+        q2Model: 'What do we enjoy? (or: What do you enjoy?)'
+      },
+      {
+        id: 2,
+        set: 1,
+        sentenceHTML: '<span class="hl-subject">Sarah</span> bought <span class="hl-object">a new laptop</span> yesterday.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who bought a new laptop yesterday', 'who bought a new laptop'],
+        q1Model: 'Who bought a new laptop yesterday?',
+        q2Starter: 'What',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: ['what did sarah buy yesterday', 'what did sarah buy'],
+        q2Model: 'What did Sarah buy yesterday?'
+      },
+      {
+        id: 3,
+        set: 1,
+        sentenceHTML: '<span class="hl-subject">My colleagues</span> drink <span class="hl-object">three cups of coffee</span> every morning.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who drinks three cups of coffee every morning', 'who drinks three cups of coffee'],
+        q1Model: 'Who drinks three cups of coffee every morning?',
+        q2Starter: 'What',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: [
+          'what do my colleagues drink every morning',
+          'what do my colleagues drink',
+          'what do your colleagues drink every morning',
+          'what do your colleagues drink'
+        ],
+        q2Model: 'What do my colleagues drink every morning? (or: ...your colleagues...)'
+      },
+      {
+        id: 4,
+        set: 1,
+        sentenceHTML: '<span class="hl-subject">The train</span> arrived <span class="hl-object">at 8:30 AM</span>.',
+        q1Starter: 'What',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['what arrived at 830 am', 'what arrived at 8 30 am', 'what arrived at 830'],
+        q1Model: 'What arrived at 8:30 AM?',
+        q2Starter: 'When',
+        q2Role: 'Detail Question (Time)',
+        q2Type: 'obj',
+        q2Accepted: ['when did the train arrive'],
+        q2Model: 'When did the train arrive?'
+      },
+      {
+        id: 5,
+        set: 1,
+        sentenceHTML: '<span class="hl-subject">Tom</span> invited <span class="hl-object">his neighbors</span> to the barbecue.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who invited his neighbors to the barbecue', 'who invited his neighbors', 'who invited his neighbours to the barbecue', 'who invited his neighbours'],
+        q1Model: 'Who invited his neighbors to the barbecue?',
+        q2Starter: 'Who',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: ['who did tom invite to the barbecue', 'who did tom invite', 'whom did tom invite to the barbecue', 'whom did tom invite'],
+        q2Model: 'Who did Tom invite to the barbecue?'
+      },
+      {
+        id: 6,
+        set: 2,
+        sentenceHTML: '<span class="hl-subject">Our manager</span> organizes <span class="hl-object">team meetings</span> on Fridays.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who organizes team meetings on fridays', 'who organizes team meetings', 'who organises team meetings on fridays', 'who organises team meetings'],
+        q1Model: 'Who organizes team meetings on Fridays?',
+        q2Starter: 'When',
+        q2Role: 'Detail Question (Time)',
+        q2Type: 'obj',
+        q2Accepted: [
+          'when does our manager organize team meetings',
+          'when does your manager organize team meetings',
+          'when does our manager organise team meetings',
+          'when does your manager organise team meetings'
+        ],
+        q2Model: 'When does our manager organize team meetings? (or: ...your manager...)'
+      },
+      {
+        id: 7,
+        set: 2,
+        sentenceHTML: '<span class="hl-subject">A famous chef</span> opened <span class="hl-object">this Italian restaurant</span> in 2022.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who opened this italian restaurant in 2022', 'who opened this italian restaurant'],
+        q1Model: 'Who opened this Italian restaurant in 2022?',
+        q2Starter: 'What',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: ['what did a famous chef open in 2022', 'what did a famous chef open'],
+        q2Model: 'What did a famous chef open in 2022?'
+      },
+      {
+        id: 8,
+        set: 2,
+        sentenceHTML: '<span class="hl-subject">Heavy snow</span> blocked <span class="hl-object">the mountain road</span> last night.',
+        q1Starter: 'What',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['what blocked the mountain road last night', 'what blocked the mountain road'],
+        q1Model: 'What blocked the mountain road last night?',
+        q2Starter: 'What',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: ['what did heavy snow block last night', 'what did heavy snow block'],
+        q2Model: 'What did heavy snow block last night?'
+      },
+      {
+        id: 9,
+        set: 2,
+        sentenceHTML: '<span class="hl-subject">Elena</span> met <span class="hl-object">her old friend</span> at the airport.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who met her old friend at the airport', 'who met her old friend'],
+        q1Model: 'Who met her old friend at the airport?',
+        q2Starter: 'Where',
+        q2Role: 'Detail Question (Place)',
+        q2Type: 'obj',
+        q2Accepted: ['where did elena meet her old friend'],
+        q2Model: 'Where did Elena meet her old friend?'
+      },
+      {
+        id: 10,
+        set: 2,
+        sentenceHTML: '<span class="hl-subject">Local artists</span> paint <span class="hl-object">colorful murals</span> in this district.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: [
+          'who paints colorful murals in this district',
+          'who paints colorful murals',
+          'who paints colourful murals in this district',
+          'who paints colourful murals'
+        ],
+        q1Model: 'Who paints colorful murals in this district?',
+        q2Starter: 'What',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: ['what do local artists paint in this district', 'what do local artists paint'],
+        q2Model: 'What do local artists paint in this district?'
+      },
+      {
+        id: 11,
+        set: 3,
+        sentenceHTML: '<span class="hl-subject">The loud music</span> woke up <span class="hl-object">the baby</span>.',
+        q1Starter: 'What',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['what woke up the baby', 'what woke the baby up'],
+        q1Model: 'What woke up the baby?',
+        q2Starter: 'Who',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: ['who did the loud music wake up', 'whom did the loud music wake up'],
+        q2Model: 'Who did the loud music wake up?'
+      },
+      {
+        id: 12,
+        set: 3,
+        sentenceHTML: '<span class="hl-subject">My sister</span> sends <span class="hl-object">funny memes</span> in our family chat.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who sends funny memes in our family chat', 'who sends funny memes'],
+        q1Model: 'Who sends funny memes in our family chat?',
+        q2Starter: 'What',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: [
+          'what does my sister send in our family chat',
+          'what does my sister send',
+          'what does your sister send in your family chat',
+          'what does your sister send in our family chat',
+          'what does your sister send'
+        ],
+        q2Model: 'What does my sister send in our family chat? (or: ...your sister...)'
+      },
+      {
+        id: 13,
+        set: 3,
+        sentenceHTML: '<span class="hl-subject">The delivery driver</span> left <span class="hl-object">the package</span> near the door.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who left the package near the door', 'who left the package'],
+        q1Model: 'Who left the package near the door?',
+        q2Starter: 'Where',
+        q2Role: 'Detail Question (Place)',
+        q2Type: 'obj',
+        q2Accepted: ['where did the delivery driver leave the package'],
+        q2Model: 'Where did the delivery driver leave the package?'
+      },
+      {
+        id: 14,
+        set: 3,
+        sentenceHTML: '<span class="hl-subject">David</span> chose <span class="hl-object">the sushi restaurant</span> for tonight.',
+        q1Starter: 'Who',
+        q1Role: 'Subject Question',
+        q1Type: 'subj',
+        q1Accepted: ['who chose the sushi restaurant for tonight', 'who chose the sushi restaurant'],
+        q1Model: 'Who chose the sushi restaurant for tonight?',
+        q2Starter: 'What',
+        q2Role: 'Object Question',
+        q2Type: 'obj',
+        q2Accepted: ['what did david choose for tonight', 'what did david choose'],
+        q2Model: 'What did David choose for tonight?'
+      }
+    ];
+
+    const mcItems = [
+      {
+        id: 1,
+        context: 'You see broken glass on the kitchen floor.',
+        options: ['Who did break the window?', 'Who broke the window?'],
+        correctIndex: 1,
+        explanation: 'Correct! "Who" is the subject (the person who did the action), so we do not use "did".'
+      },
+      {
+        id: 2,
+        context: 'You are watching an exciting movie with a friend.',
+        options: ['What happens next?', 'What does happen next?'],
+        correctIndex: 0,
+        explanation: 'Correct! "What" is the subject here, so we use the normal 3rd-person verb "happens".'
+      },
+      {
+        id: 3,
+        context: 'Your friend was talking on the phone a minute ago.',
+        options: ['Who you called?', 'Who did you call?'],
+        correctIndex: 1,
+        explanation: 'Correct! "You" is the subject, and "Who" is the object—so we need the auxiliary verb "did".'
+      },
+      {
+        id: 4,
+        context: 'Someone left a nice message on your desk.',
+        options: ['Who wrote this note?', 'Who did write this note?'],
+        correctIndex: 0,
+        explanation: 'Correct! We are asking about the subject (the writer), so we use the past simple verb "wrote".'
+      },
+      {
+        id: 5,
+        context: 'Your colleague looks very happy after a meeting.',
+        options: ['What did the manager say?', 'What the manager said?'],
+        correctIndex: 0,
+        explanation: 'Correct! "The manager" is the subject, so this is an Object Question and requires "did".'
+      },
+      {
+        id: 6,
+        context: 'You are looking at a list of guests for Friday.',
+        options: ['Who comes to the party on Friday?', 'Who come to the party on Friday?'],
+        correctIndex: 0,
+        explanation: 'Correct! In Present Simple Subject Questions, "Who" takes a 3rd-person singular verb (-s).'
+      },
+      {
+        id: 7,
+        context: 'A strange noise came from the garden.',
+        options: ['What made that noise?', 'What did make that noise?'],
+        correctIndex: 0,
+        explanation: 'Correct! "What" is the subject causing the noise, so no auxiliary "did" is needed.'
+      },
+      {
+        id: 8,
+        context: 'Your friend just came back from a shopping trip.',
+        options: ['What bought you at the mall?', 'What did you buy at the mall?'],
+        correctIndex: 1,
+        explanation: 'Correct! "You" is the subject, and "What" is the object—so we use "did you buy".'
+      }
+    ];
+
+    const fixItems = [
+      {
+        id: 1,
+        wrong: 'Who did eat my sandwich?',
+        accepted: ['who ate my sandwich'],
+        model: 'Who ate my sandwich?',
+        hint: 'Subject question in Past Simple: remove "did" and use the past verb "ate".'
+      },
+      {
+        id: 2,
+        wrong: 'Who live in that big house on the corner?',
+        accepted: ['who lives in that big house on the corner', 'who lives in that big house'],
+        model: 'Who lives in that big house on the corner?',
+        hint: 'Subject question in Present Simple: add "-s" to the verb ("lives").'
+      },
+      {
+        id: 3,
+        wrong: 'Where Sarah went after work?',
+        accepted: ['where did sarah go after work'],
+        model: 'Where did Sarah go after work?',
+        hint: 'Detail question with a known subject ("Sarah"): use "did" + base verb "go".'
+      },
+      {
+        id: 4,
+        wrong: 'What did happen at the meeting yesterday?',
+        accepted: ['what happened at the meeting yesterday', 'what happened at the meeting'],
+        model: 'What happened at the meeting yesterday?',
+        hint: 'Subject question: "What" is the subject, so use "happened" without "did".'
+      },
+      {
+        id: 5,
+        wrong: 'What kind of music your brother listens to?',
+        accepted: ['what kind of music does your brother listen to'],
+        model: 'What kind of music does your brother listen to?',
+        hint: 'Object question in Present Simple: add "does" before "your brother".'
+      },
+      {
+        id: 6,
+        wrong: 'Who did give you those flowers?',
+        accepted: ['who gave you those flowers'],
+        model: 'Who gave you those flowers?',
+        hint: 'Subject question in Past Simple: remove "did" and use "gave".'
+      },
+      {
+        id: 7,
+        wrong: 'When the concert starts tonight?',
+        accepted: ['when does the concert start tonight', 'when does the concert start'],
+        model: 'When does the concert start tonight?',
+        hint: 'Detail question about time: add "does" before "the concert".'
+      },
+      {
+        id: 8,
+        wrong: 'Who does clean the office every evening?',
+        accepted: ['who cleans the office every evening', 'who cleans the office'],
+        model: 'Who cleans the office every evening?',
+        hint: 'Positive Subject question: remove "does" and use "cleans".'
+      }
+    ];
+
+    const speakingPrompts = [
+      {
+        id: 1,
+        goal: 'Find out the person in your partner’s friend group who usually pays the bill.',
+        starter: 'Who usually pays the bill when you go out with friends?'
+      },
+      {
+        id: 2,
+        goal: 'Find out the last thing your partner bought online.',
+        starter: 'What did you buy online recently?'
+      },
+      {
+        id: 3,
+        goal: 'Find out the person who makes your partner laugh the most.',
+        starter: 'Who makes you laugh the most?'
+      },
+      {
+        id: 4,
+        goal: 'Find out the last time your partner cooked a big meal.',
+        starter: 'When did you last cook a big meal?'
+      },
+      {
+        id: 5,
+        goal: 'Find out the thing that annoys your partner the most in traffic or on public transport.',
+        starter: 'What annoys you the most in traffic / on public transport?'
+      },
+      {
+        id: 6,
+        goal: 'Find out the person who gave your partner the best advice this year.',
+        starter: 'Who gave you the best advice this year?'
+      }
+    ];
+
+    // ==========================================
+    // STATE & SCORING
+    // ==========================================
+    const solvedKeys = new Set();
+    const totalTasks = (drillItems.length * 2) + mcItems.length + fixItems.length; // 28 + 8 + 8 = 44
+
+    document.getElementById('total-display').textContent = totalTasks;
+
+    function markSolved(key) {
+      if (!solvedKeys.has(key)) {
+        solvedKeys.add(key);
+        document.getElementById('score-display').textContent = solvedKeys.size;
+      }
+    }
+
+    function normalizeAnswer(str) {
+      return str
+        .toLowerCase()
+        .replace(/[?.!,:'"’]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    // ==========================================
+    // NAVIGATION
+    // ==========================================
+    function goToStep(stepNum) {
+      document.querySelectorAll('.step-btn').forEach(btn => {
+        btn.classList.toggle('active', Number(btn.dataset.step) === stepNum);
+      });
+      document.querySelectorAll('.section-panel').forEach(panel => {
+        panel.classList.remove('active');
+      });
+      const target = document.getElementById(`section-${stepNum}`);
+      if (target) {
+        target.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    document.querySelectorAll('.step-btn').forEach(btn => {
+      btn.addEventListener('click', () => goToStep(Number(btn.dataset.step)));
+    });
+
+    // ==========================================
+    // RENDER SECTION 3: GUIDED DRILLS
+    // ==========================================
+    function renderDrills(filterSet = 'all') {
+      const container = document.getElementById('drill-container');
+      container.innerHTML = '';
+
+      const filtered = filterSet === 'all'
+        ? drillItems
+        : drillItems.filter(item => String(item.set) === String(filterSet));
+
+      filtered.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'drill-card';
+        card.innerHTML = `
+          <div class="drill-top">
+            <span class="drill-index">#${item.id}</span>
+            <div class="drill-statement">${item.sentenceHTML}</div>
+          </div>
+          <div class="drill-rows">
+            ${buildDrillRowHTML(item.id, 1, item.q1Starter, item.q1Role, item.q1Type)}
+            ${buildDrillRowHTML(item.id, 2, item.q2Starter, item.q2Role, item.q2Type)}
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function buildDrillRowHTML(itemId, qNum, starter, roleLabel, roleType) {
+      const inputId = `drill-${itemId}-q${qNum}`;
+      const fbId = `fb-${itemId}-q${qNum}`;
+      return `
+        <div class="drill-row">
+          <div class="row-label">
+            <span class="role-tag ${roleType}">${roleLabel}</span>
+            <span>Start with <strong>"${starter}..."</strong></span>
+          </div>
+          <div class="input-group">
+            <span class="starter-chip">${starter}</span>
+            <input
+              type="text"
+              id="${inputId}"
+              class="text-input"
+              placeholder="Finish the question..."
+              autocomplete="off"
+              onkeydown="if(event.key==='Enter') checkDrill(${itemId}, ${qNum})"
+            />
+            <button type="button" class="btn btn-primary" onclick="checkDrill(${itemId}, ${qNum})">Check</button>
+            <button type="button" class="btn btn-secondary" onclick="showDrillAnswer(${itemId}, ${qNum})">Show Answer</button>
+          </div>
+          <div id="${fbId}" class="feedback-msg"></div>
+        </div>
+      `;
+    }
+
+    function checkDrill(itemId, qNum) {
+      const item = drillItems.find(d => d.id === itemId);
+      const inputEl = document.getElementById(`drill-${itemId}-q${qNum}`);
+      const fbEl = document.getElementById(`fb-${itemId}-q${qNum}`);
+      const starter = qNum === 1 ? item.q1Starter : item.q2Starter;
+      const accepted = qNum === 1 ? item.q1Accepted : item.q2Accepted;
+      const model = qNum === 1 ? item.q1Model : item.q2Model;
+
+      let raw = inputEl.value.trim();
+      if (!raw) {
+        fbEl.className = 'feedback-msg show err';
+        fbEl.textContent = 'Please type your question first.';
+        return;
+      }
+
+      // Allow the user to type either the full question ("Who enjoys...") or just the continuation ("enjoys...")
+      let fullCandidate = normalizeAnswer(raw);
+      const starterNorm = normalizeAnswer(starter);
+      if (!fullCandidate.startsWith(starterNorm + ' ') && fullCandidate !== starterNorm) {
+        fullCandidate = `${starterNorm} ${fullCandidate}`;
+      }
+
+      const isMatch = accepted.some(ans => normalizeAnswer(ans) === fullCandidate);
+
+      if (isMatch) {
+        inputEl.classList.remove('is-wrong');
+        inputEl.classList.add('is-correct');
+        fbEl.className = 'feedback-msg show ok';
+        fbEl.textContent = `Excellent! ${model}`;
+        markSolved(`drill-${itemId}-q${qNum}`);
+      } else {
+        inputEl.classList.remove('is-correct');
+        inputEl.classList.add('is-wrong');
+        fbEl.className = 'feedback-msg show err';
+        fbEl.textContent = qNum === 1
+          ? 'Not quite. Remember: in a Subject Question, do NOT use do/does/did. Check your verb form!'
+          : 'Not quite. Remember: in an Object/Detail Question, use do / does / did + subject + base verb.';
+      }
+    }
+
+    function showDrillAnswer(itemId, qNum) {
+      const item = drillItems.find(d => d.id === itemId);
+      const inputEl = document.getElementById(`drill-${itemId}-q${qNum}`);
+      const fbEl = document.getElementById(`fb-${itemId}-q${qNum}`);
+      const model = qNum === 1 ? item.q1Model : item.q2Model;
+
+      inputEl.classList.remove('is-wrong');
+      fbEl.className = 'feedback-msg show info';
+      fbEl.textContent = `Model answer: ${model}`;
+    }
+
+    // Set filter buttons
+    document.querySelectorAll('.filter-bar .set-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-bar .set-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderDrills(btn.dataset.set);
+      });
+    });
+
+    // ==========================================
+    // RENDER SECTION 4: PART A & PART B
+    // ==========================================
+    function renderPartA() {
+      const container = document.getElementById('part-a-container');
+      container.innerHTML = '';
+
+      mcItems.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'quiz-item';
+        card.innerHTML = `
+          <div class="quiz-context">${item.id}. Context: ${item.context}</div>
+          <div class="mc-options">
+            <button type="button" class="mc-btn" id="mc-${item.id}-0" onclick="chooseMC(${item.id}, 0)">${item.options[0]}</button>
+            <button type="button" class="mc-btn" id="mc-${item.id}-1" onclick="chooseMC(${item.id}, 1)">${item.options[1]}</button>
+          </div>
+          <div id="mc-fb-${item.id}" class="feedback-msg"></div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function chooseMC(itemId, optionIndex) {
+      const item = mcItems.find(m => m.id === itemId);
+      const btn0 = document.getElementById(`mc-${itemId}-0`);
+      const btn1 = document.getElementById(`mc-${itemId}-1`);
+      const fb = document.getElementById(`mc-fb-${itemId}`);
+
+      btn0.classList.remove('chosen-correct', 'chosen-wrong');
+      btn1.classList.remove('chosen-correct', 'chosen-wrong');
+
+      const chosenBtn = optionIndex === 0 ? btn0 : btn1;
+
+      if (optionIndex === item.correctIndex) {
+        chosenBtn.classList.add('chosen-correct');
+        fb.className = 'feedback-msg show ok';
+        fb.textContent = item.explanation;
+        markSolved(`mc-${itemId}`);
+      } else {
+        chosenBtn.classList.add('chosen-wrong');
+        fb.className = 'feedback-msg show err';
+        fb.textContent = 'Try again! Check whether the question word is the Subject or the Object.';
+      }
+    }
+
+    function renderPartB() {
+      const container = document.getElementById('part-b-container');
+      container.innerHTML = '';
+
+      fixItems.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'quiz-item';
+        card.innerHTML = `
+          <div class="quiz-context">${item.id}. Correct the mistake in this question:</div>
+          <div class="wrong-sentence">&times; ${item.wrong}</div>
+          <div class="input-group">
+            <input
+              type="text"
+              id="fix-input-${item.id}"
+              class="text-input"
+              placeholder="Write the corrected question..."
+              autocomplete="off"
+              onkeydown="if(event.key==='Enter') checkFix(${item.id})"
+            />
+            <button type="button" class="btn btn-primary" onclick="checkFix(${item.id})">Check</button>
+            <button type="button" class="btn btn-secondary" onclick="showFixAnswer(${item.id})">Show Answer</button>
+          </div>
+          <div id="fix-fb-${item.id}" class="feedback-msg" style="margin-top: 8px;"></div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function checkFix(itemId) {
+      const item = fixItems.find(f => f.id === itemId);
+      const inputEl = document.getElementById(`fix-input-${itemId}`);
+      const fbEl = document.getElementById(`fix-fb-${itemId}`);
+
+      const val = normalizeAnswer(inputEl.value);
+      if (!val) {
+        fbEl.className = 'feedback-msg show err';
+        fbEl.textContent = 'Please type the corrected question first.';
+        return;
+      }
+
+      const isMatch = item.accepted.some(ans => normalizeAnswer(ans) === val);
+      if (isMatch) {
+        inputEl.classList.remove('is-wrong');
+        inputEl.classList.add('is-correct');
+        fbEl.className = 'feedback-msg show ok';
+        fbEl.textContent = `Spot on! ${item.model}`;
+        markSolved(`fix-${itemId}`);
+      } else {
+        inputEl.classList.remove('is-correct');
+        inputEl.classList.add('is-wrong');
+        fbEl.className = 'feedback-msg show err';
+        fbEl.textContent = `Not quite. Hint: ${item.hint}`;
+      }
+    }
+
+    function showFixAnswer(itemId) {
+      const item = fixItems.find(f => f.id === itemId);
+      const inputEl = document.getElementById(`fix-input-${itemId}`);
+      const fbEl = document.getElementById(`fix-fb-${itemId}`);
+
+      inputEl.classList.remove('is-wrong');
+      fbEl.className = 'feedback-msg show info';
+      fbEl.textContent = `Correct question: ${item.model}`;
+    }
+
+    function switchPart4(part) {
+      document.getElementById('tab-part-a').classList.toggle('active', part === 'a');
+      document.getElementById('tab-part-b').classList.toggle('active', part === 'b');
+      document.getElementById('part-a-container').style.display = part === 'a' ? 'block' : 'none';
+      document.getElementById('part-b-container').style.display = part === 'b' ? 'block' : 'none';
+    }
+
+    // ==========================================
+    // RENDER SECTION 5: SPEAKING PROMPTS
+    // ==========================================
+    function renderSpeaking() {
+      const container = document.getElementById('speaking-container');
+      container.innerHTML = '';
+
+      speakingPrompts.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'speak-card';
+        card.innerHTML = `
+          <div>
+            <div class="discuss-num" style="margin-bottom: 6px;">Challenge ${item.id}</div>
+            <p class="speak-prompt">${item.goal}</p>
+          </div>
+          <div>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="toggleHint(${item.id}, this)">Show Question</button>
+            <div id="speak-hint-${item.id}" class="hint-box" style="margin-top: 10px;">${item.starter}</div>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function toggleHint(id, btn) {
+      const box = document.getElementById(`speak-hint-${id}`);
+      const isShown = box.classList.toggle('show');
+      btn.textContent = isShown ? 'Hide Question' : 'Show Question';
+    }
+
+    // ==========================================
+    // RESET ALL
+    // ==========================================
+    document.getElementById('reset-all-btn').addEventListener('click', () => {
+      solvedKeys.clear();
+      document.getElementById('score-display').textContent = '0';
+
+      // Reset Section 3 filter & inputs
+      document.querySelectorAll('.filter-bar .set-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.set === 'all');
+      });
+      renderDrills('all');
+      renderPartA();
+      renderPartB();
+      renderSpeaking();
+    });
+
+    // Initialize all sections
+    renderDrills('all');
+    renderPartA();
+    renderPartB();
+    renderSpeaking();
+  </script>
+</body>
+</html>
